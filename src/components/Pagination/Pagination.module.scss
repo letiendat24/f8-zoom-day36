@@ -1,0 +1,34 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.paginationList {
+    display: flex;
+    gap: 4px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}
+
+.pageItem {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    user-select: none;
+
+    &.active {
+        background: #007bff;
+        color: white;
+        font-weight: bold;
+        pointer-events: none;
+    }
+}

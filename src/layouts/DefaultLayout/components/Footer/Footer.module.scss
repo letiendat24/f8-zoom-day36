@@ -1,0 +1,62 @@
+.footer {
+    margin-top: 30px;
+}
+
+.titleFooter {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+.footerContent {
+    display: flex;
+    justify-content: space-between;
+    background-color: #123c3b;
+    padding: 30px;
+    color: white;
+}
+
+.footerLeft {
+    flex: 1;
+    max-width: 50%;
+}
+
+.footerRight {
+    display: flex;
+    flex: 0;
+    justify-content: end;
+    gap: 50px;
+}
+.footerCopyRight {
+    text-align: center;
+    background-color:#d99a36;
+    color: white;
+    padding: 5px 0px;
+}
+.footerSocial {
+    margin: 20px 0px;
+}
+.footerSocial ul{
+    display: flex;
+    gap: 10px;
+}
+.buttonFooter {
+    padding: 10px 16px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    cursor: pointer;
+}
+.titleLegal, .titleSiteMap{
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.footerItem{
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 5px 0px;
+}
+.active {
+    text-decoration: underline;
+}
